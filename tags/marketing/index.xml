@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Louis Belpaire</copyright>
-    <lastBuildDate>Fri, 29 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://louisbel.github.io/tags/marketing/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://louisbel.github.io/tags/marketing/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>7 predictions for 2027</title>
+      <link>https://louisbel.github.io/posts/7-predictions-for-2027/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://louisbel.github.io/posts/7-predictions-for-2027/</guid>
+      <description>Seven predictions for marketing teams in 2027, from building their own stack to self-reinforcing workflows.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://louisbel.github.io/posts/7-predictions-for-2027/featured.png" />
+    </item>
     
     <item>
       <title>I Raced Claude Code to Launch ChatGPT Ads</title>

@@ -7,14 +7,44 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Louis Belpaire</copyright>
-    <lastBuildDate>Mon, 29 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://louisbel.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://louisbel.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Agents</title>
+      <link>https://louisbel.github.io/tags/agents/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://louisbel.github.io/tags/agents/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>AI</title>
       <link>https://louisbel.github.io/tags/ai/</link>
-      <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       
       <guid>https://louisbel.github.io/tags/ai/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Marketing</title>
+      <link>https://louisbel.github.io/tags/marketing/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://louisbel.github.io/tags/marketing/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Productivity</title>
+      <link>https://louisbel.github.io/tags/productivity/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://louisbel.github.io/tags/productivity/</guid>
       <description></description>
       
     </item>
@@ -80,16 +110,6 @@
     </item>
     
     <item>
-      <title>Marketing</title>
-      <link>https://louisbel.github.io/tags/marketing/</link>
-      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://louisbel.github.io/tags/marketing/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Paid Media</title>
       <link>https://louisbel.github.io/tags/paid-media/</link>
       <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
@@ -135,16 +155,6 @@
       <pubDate>Tue, 21 Apr 2026 00:00:00 +0000</pubDate>
       
       <guid>https://louisbel.github.io/tags/video-generation/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
-      <title>Productivity</title>
-      <link>https://louisbel.github.io/tags/productivity/</link>
-      <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://louisbel.github.io/tags/productivity/</guid>
       <description></description>
       
     </item>
