@@ -115,8 +115,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.f485423bcaa4ca0388c0331fb36959cf7129ba52d10209794b6f6e7502f3c5e4f1762567cae1f78b49b4bef2dd239a2ced3ca92977608319894a3cedb1ef5876.css"
-    integrity="sha512-9IVCO8qkygOIwDMfs2lZz3EpulLRAgl5S29udQLzxeTxdiVnyuH3i0m0vvLdI5os7TypKXdggxmJSjztse9Ydg==">
+    href="/css/main.bundle.min.fa657a7c504cff81d34dfd4c560bf9c0ab4c73d17c092931c880d7156884ad01b2a6c86a2d7d90182a102c536b5c30114f49279a3939b42e32c2634592fb6ff0.css"
+    integrity="sha512-&#43;mV6fFBM/4HTTf1MVgv5wKtMc9F8CSkxyIDXFWiErQGypshqLX2QGCoQLFNrXDART0knmjk5tC4ywmNFkvtv8A==">
 
   
   
@@ -750,9 +750,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </span>
     
 </h2>
-
-<div class="not-prose testimonials">
-  
+<div class="not-prose tcar tcar--few">
+  <div class="testimonials" tabindex="0" role="group" aria-label="Testimonials, scroll sideways or use the arrow keys">
+    
     <figure class="testimonial">
       <blockquote><p>If you&#39;re looking for someone to bridge the gap between high-level strategy and cutting-edge execution, Louie is your person. As an early adopter of Claude Code in late 2025, Louie was ahead of the curve in integrating agentic AI into our day-to-day operations by building custom tools for everything from campaign reporting and competitive intelligence to creative ideation. Louis doesn&#39;t just use AI; he understands how to leverage it to scale impact and deliver results. He&#39;d be an incredible asset to any team pursuing AI transformation.</p></blockquote>
       <figcaption>
@@ -761,7 +761,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span class="testimonial-rel">Managed Louis directly at WorldStrides</span>
       </figcaption>
     </figure>
-  
+    
     <figure class="testimonial">
       <blockquote><p>It&#39;s rare to come across standout talent like Louis. I&#39;ve worked closely with Louis for that past 5 years, where we&#39;ve tackled the challenges that come with growing an agency in a complex, competitive industry. Louis&#39; ability to synthesize complex problems and datasets, then to provide forward-thinking ideas and solutions is unlike any I&#39;ve seen before and was critical in delighting clients and fellow employees alike. Not to mention his ability to empathize with everyone he encounters, always willing to engage in meaningful conversation. As a team member or leader, Louis earns my highest recommendation.</p></blockquote>
       <figcaption>
@@ -770,7 +770,34 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <span class="testimonial-rel">Worked with Louis at Silverback Strategies</span>
       </figcaption>
     </figure>
-  
+    
+  </div>
+  <div class="tcar-nav" hidden>
+    <button type="button" class="tcar-btn" data-dir="-1" aria-label="Previous testimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="tcar-dots"><button type="button" class="tcar-dot" aria-label="Testimonial 1 of 2: Bridget Hartman"></button><button type="button" class="tcar-dot" aria-label="Testimonial 2 of 2: Andrew Nelson"></button></div>
+    <button type="button" class="tcar-btn" data-dir="1" aria-label="Next testimonial"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <script>
+  (function () {
+    var root = document.currentScript.parentElement, track = root.querySelector('.testimonials'),
+        cards = track.children, nav = root.querySelector('.tcar-nav'),
+        btns = nav.querySelectorAll('.tcar-btn'), dots = nav.querySelectorAll('.tcar-dot');
+    function max() { return track.scrollWidth - track.clientWidth; }
+    function near() { var b = 0; for (var i = 1; i < cards.length; i++)
+      if (Math.abs(cards[i].offsetLeft - track.scrollLeft) < Math.abs(cards[b].offsetLeft - track.scrollLeft)) b = i; return b; }
+    function go(i) { i = Math.max(0, Math.min(cards.length - 1, i));
+      track.scrollTo({ left: cards[i].offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+    function step(d) { go(d > 0 && track.scrollLeft >= max() - 2 ? cards.length - 1 : near() + d); }
+    function sync() { var end = track.scrollLeft >= max() - 2, cur = end && max() > 2 ? cards.length - 1 : near();
+      nav.hidden = max() <= 2; btns[0].disabled = track.scrollLeft < 2; btns[1].disabled = end;
+      dots.forEach(function (d, i) { if (i === cur) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); }); }
+    btns.forEach(function (b) { b.addEventListener('click', function () { step(+b.dataset.dir); }); });
+    dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); step(e.key === 'ArrowRight' ? 1 : -1); } });
+    track.addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
+  })();
+  </script>
 </div>
 
 
